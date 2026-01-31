@@ -23,6 +23,9 @@ public class Appointment {
     @Column(length = 500)
     private String reason;
 
+    @Column
+    private String privateData;
+
     @ManyToOne
     @ToString.Exclude
     @JoinColumn(name = "patient_id", nullable = false) // patient is required and not nullable
